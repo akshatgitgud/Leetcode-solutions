@@ -11,11 +11,13 @@ ps : many previous solutions aren't here.
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/2271-rearrange-array-elements-by-sign) |
+| [3581-the-two-sneaky-numbers-of-digitville](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
+| [3581-the-two-sneaky-numbers-of-digitville](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -46,7 +48,7 @@ ps : many previous solutions aren't here.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
-## Boyer Moore Majority Vote Algorithm
+## Boyer ÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
@@ -54,4 +56,8 @@ ps : many previous solutions aren't here.
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+## Math
+|  |
+| ------- |
+| [3581-the-two-sneaky-numbers-of-digitville](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 <!---LeetCode Topics End-->
