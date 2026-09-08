@@ -32,10 +32,12 @@ ps : many previous solutions aren't here.
 | ------- |
 | [0058-length-of-last-word](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0125-valid-palindrome) |
+| [3811-reverse-degree-of-a-string](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/3811-reverse-degree-of-a-string) |
 ## Simulation
 |  |
 | ------- |
 | [2271-rearrange-array-elements-by-sign](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/2271-rearrange-array-elements-by-sign) |
+| [3811-reverse-degree-of-a-string](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/3811-reverse-degree-of-a-string) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -48,7 +50,7 @@ ps : many previous solutions aren't here.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
-## Boyer ÂMoore Majority Vote Algorithm
+## Boyer ÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
