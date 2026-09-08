@@ -10,6 +10,7 @@ ps : many previous solutions aren't here.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/2099-number-of-strings-that-appear-as-substrings-in-word) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/2271-rearrange-array-elements-by-sign) |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 ## Hash Table
@@ -32,6 +33,7 @@ ps : many previous solutions aren't here.
 | ------- |
 | [0058-length-of-last-word](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0125-valid-palindrome) |
+| [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/2099-number-of-strings-that-appear-as-substrings-in-word) |
 | [3811-reverse-degree-of-a-string](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/3811-reverse-degree-of-a-string) |
 ## Simulation
 |  |
@@ -50,7 +52,7 @@ ps : many previous solutions aren't here.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
-## Boyer ÃÂMoore Majority Vote Algorithm
+## Boyer ÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
