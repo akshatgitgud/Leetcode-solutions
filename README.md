@@ -10,6 +10,7 @@ ps : many previous solutions aren't here.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [0485-max-consecutive-ones](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/2099-number-of-strings-that-appear-as-substrings-in-word) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/2271-rearrange-array-elements-by-sign) |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
@@ -52,7 +53,7 @@ ps : many previous solutions aren't here.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
-## Boyer ÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
+## Boyer ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
