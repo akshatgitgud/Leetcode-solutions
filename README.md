@@ -18,6 +18,7 @@ ps : many previous solutions aren't here.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0001-two-sum) |
+| [0141-linked-list-cycle](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0169-majority-element) |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 ## Dynamic Programming
@@ -28,6 +29,7 @@ ps : many previous solutions aren't here.
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/2271-rearrange-array-elements-by-sign) |
 ## String
 |  |
@@ -74,8 +76,13 @@ ps : many previous solutions aren't here.
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0141-linked-list-cycle](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/akshatgitgud/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
